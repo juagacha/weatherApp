@@ -1,11 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="App web para consultar el clima de una ciudad usando la API de OpenWeatherMap.">
+    <meta name="keywords" content="clima, tiempo, meteorología, OpenWeatherMap, app web">
+    <meta name="robots" content="index, follow">
+
+    <title>AuraWeather</title>
 </head>
 <body>
-    
+    <header>
+        <h1>AuraWeather</h1>
+    </header>
+    <main>
+        <p>Bienvenido a la App del Clima!</p>
+        <form  id="weather-form">
+            <label for="city">Ingrese el nombre de la ciudad:</label>
+            <input type="text" id="city" name="city" required>
+            <button type="submit">Consultar Clima</button>
+    </main>
+    <footer>
+    <p>&copy; 2024 App del Clima. Todos los derechos reservados.</p>
+    </footer>
 </body>
 </html>

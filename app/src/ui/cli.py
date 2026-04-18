@@ -56,7 +56,7 @@ def get_temperature_unit() -> str:
     
     # Validar la opción ingresada
     if unit not in ("C", "F"):
-        raise InvalidInputError("Por favor, elige 'C' o 'F'")
+        raise InvalidInputError("Por favor, elige 'celsius' o 'fahrenheit'")
     
     return unit
 
